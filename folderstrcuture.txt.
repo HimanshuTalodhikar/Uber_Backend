@@ -1,0 +1,12 @@
+ride-matching-system/
+│
+├── api-gateway/
+├── rider-service/
+├── driver-service/
+├── ride-service/
+├── matching-service/
+├── notification-service/
+│
+├── common-lib/              # shared DTOs, utils
+├── docker-compose.yml
+├── README.md
